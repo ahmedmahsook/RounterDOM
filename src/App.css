@@ -1,0 +1,177 @@
+/* Global font for cleaner UI */
+* {
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+/* ------- Registration & Login Container ------- */
+
+.reg-container,
+.log-container {
+    text-align: center;
+    margin: 120px auto;
+    padding: 30px;
+    width: 400px;
+
+    background: #DBC2A6; /* soft beige */
+    border: none;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.reg-container:hover,
+.log-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 28px rgba(0, 0, 0, 0.22);
+}
+
+.reg-container h2,
+.log-container h2 {
+    padding-bottom: 20px;    
+    color: #414A37;
+    font-size: 26px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* ------- Home Container ------- */
+
+.home-container {
+    text-align: center;
+    margin-top: 180px;
+    padding: 20px;
+}
+
+.home-container h2 {
+    color: #99744A;
+    font-size: 32px;
+    font-weight: 600;
+}
+.setting-box {
+    text-align: center;
+    margin-top: 180px;
+    padding: 20px;
+}
+.setting-box h2 {
+    color: #99744A;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+/* Optional: Stylish buttons */
+
+button {
+    padding: 10px 25px;
+    margin-top: 20px;
+    background-color: #414A37;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #99744A;
+    transform: scale(1.05);
+}
+
+/* Navbar container */
+.nav-bar {
+  width: 100%;
+  background-color: #414A37;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #DBC2A6;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Logo / Title */
+.nav-title {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #DBC2A6;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.nav-title:hover {
+  opacity: 0.8;
+}
+
+/* Links container */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+/* Individual links */
+.nav-links a {
+  color: #DBC2A6;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #99744A;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #99744A;
+}
+/* .nav-links a:active {
+  color: #99744A;
+  text-decoration: underline;
+} */
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .nav-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 20px;
+  }
+
+
+  
+
+  .nav-links {
+    margin-top: 10px;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}
+
+/* Prevent overlap */
+body {
+  padding-top: 70px;
+}
+
